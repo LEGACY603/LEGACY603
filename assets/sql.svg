@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" width="64" height="64" role="img"><title>SQL</title>
+<rect x="0" y="0" width="64" height="64" rx="14" fill="#1253a2"/>
+<path d="M12 37v10c0 11 40 11 40 0v-10c0 11-40 11-40 0" fill="white" />
+<path d="M12 25v10c0 11 40 11 40 0v-10c0 11-40 11-40 0" fill="#9eebff" />
+<path d="M12 13v10c0 11 40 11 40 0v-10c0 11-40 11-40 0" fill="white" />
+<ellipse cx="32" cy="13" rx="20" ry="7" fill="#b9e8ff"/>
+</svg>

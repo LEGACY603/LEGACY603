@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 403 41" width="403" height="41" role="img"><title>Full-stack development • Telegram bots • Algorithms</title>
+<style>
+text {font:bold 26px monospace;fill:#7044db}
+@media (prefers-color-scheme:dark){text{fill:#8eeafa}}
+.s1,.s2{opacity:0}
+@keyframes appear{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@keyframes reveal{0%{transform:scaleX(0)}12%,27%{transform:scaleX(1)}32%,100%{transform:scaleX(0)}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.word{animation:appear 12s step-end infinite}
+.s1{animation-delay:-8s}.s2{animation-delay:-4s}
+.cursor{animation:blink .8s step-end infinite}
+}
+</style><text x="0" y="30" style="fill:#a672ff">&gt;</text>
+<defs><clipPath id="w0"><rect width="352" height="41" class="type0"/></clipPath></defs>
+<style>@keyframes move0{0%{transform:translateX(0)}12%,27%{transform:translateX(352px)}32%,100%{transform:translateX(0)}}
+@media(prefers-reduced-motion:no-preference){
+.type0{animation:reveal 12s steps(22) 0s infinite}
+.end0{animation:move0 12s steps(22) 0s infinite}}
+@media(prefers-reduced-motion:reduce){.end0{transform:translateX(352px)}}</style>
+<g class="word s0" transform="translate(30 0)"><text x="0" y="30" textLength="352" lengthAdjust="spacingAndGlyphs" clip-path="url(#w0)">Full-stack development</text><g class="end0"><rect class="cursor" x="2" y="8" width="3" height="27" fill="#e755bc"/></g></g>
+<defs><clipPath id="w1"><rect width="208" height="41" class="type1"/></clipPath></defs>
+<style>@keyframes move1{0%{transform:translateX(0)}12%,27%{transform:translateX(208px)}32%,100%{transform:translateX(0)}}
+@media(prefers-reduced-motion:no-preference){
+.type1{animation:reveal 12s steps(13) -8s infinite}
+.end1{animation:move1 12s steps(13) -8s infinite}}
+@media(prefers-reduced-motion:reduce){.end1{transform:translateX(208px)}}</style>
+<g class="word s1" transform="translate(30 0)"><text x="0" y="30" textLength="208" lengthAdjust="spacingAndGlyphs" clip-path="url(#w1)">Telegram bots</text><g class="end1"><rect class="cursor" x="2" y="8" width="3" height="27" fill="#e755bc"/></g></g>
+<defs><clipPath id="w2"><rect width="160" height="41" class="type2"/></clipPath></defs>
+<style>@keyframes move2{0%{transform:translateX(0)}12%,27%{transform:translateX(160px)}32%,100%{transform:translateX(0)}}
+@media(prefers-reduced-motion:no-preference){
+.type2{animation:reveal 12s steps(10) -4s infinite}
+.end2{animation:move2 12s steps(10) -4s infinite}}
+@media(prefers-reduced-motion:reduce){.end2{transform:translateX(160px)}}</style>
+<g class="word s2" transform="translate(30 0)"><text x="0" y="30" textLength="160" lengthAdjust="spacingAndGlyphs" clip-path="url(#w2)">Algorithms</text><g class="end2"><rect class="cursor" x="2" y="8" width="3" height="27" fill="#e755bc"/></g></g>
+</svg>

@@ -1,6 +1,5 @@
 [← LEGACY603](https://github.com/LEGACY603)　 /　 LECTURE NOTES
 
-![A cassette and animated waveform for a sample lecture on binary search](../art/tape.svg)
 
 **Audio → transcript → Markdown or PDF**
 
