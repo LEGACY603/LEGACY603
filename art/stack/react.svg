@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="174" viewBox="0 0 64 58"><title>React</title><defs><clipPath id="frame"><rect width="64" height="58" rx="6"/></clipPath>
+<linearGradient id="bg" x2="0" y2="1">
+<stop offset="0%" stop-color="#201c42"/>
+<stop offset="100%" stop-color="#100e29"/>
+</linearGradient>
+<radialGradient id="glow">
+<stop offset="0%" stop-color="#6feaff" stop-opacity="0.53"/>
+<stop offset="100%" stop-color="#6feaff" stop-opacity="0.00"/>
+</radialGradient>
+</defs><style>
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.42}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes eq{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1.15)}75%{transform:scaleY(.73)}}
+@keyframes dash{to{stroke-dashoffset:-36}}
+@keyframes go{to{transform:translateX(-104px)}}
+@media (prefers-reduced-motion:no-preference){
+.blink{animation:blink 2s ease-in-out infinite}
+.spin{animation:spin 4s steps(18) infinite}
+.jump{animation:jump 2.5s ease-in-out infinite}
+.eq{animation:eq 1.4s ease-in-out infinite}
+.dash{animation:dash 2s linear infinite}
+.go{animation:go 3s linear infinite}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="64" height="58" fill="url(#bg)" />
+<circle cx="32" cy="19" r="32" fill="url(#glow)"/>
+<g class="jump" style="animation-delay:-1.333s;animation-duration:3.6s">
+<g class="spin" style="transform-origin:32px 21px;animation-duration:28s;animation-timing-function:linear">
+<ellipse cx="32" cy="21" rx="15" ry="5.6" transform="rotate(0 32 21)" stroke="#6feaff" stroke-width="1.5" fill="none"/>
+<ellipse cx="32" cy="21" rx="15" ry="5.6" transform="rotate(60 32 21)" stroke="#6feaff" stroke-width="1.5" fill="none"/>
+<ellipse cx="32" cy="21" rx="15" ry="5.6" transform="rotate(120 32 21)" stroke="#6feaff" stroke-width="1.5" fill="none"/>
+<circle cx="32" cy="21" r="2.6" fill="#6feaff"/>
+</g>
+</g>
+<path aria-label="React" fill="#f0ebff" transform="translate(18.08 48.00) scale(0.0049311 0.0048828)" d="M135 0V-1490H716Q886 -1490 1005 -1430Q1124 -1370 1186.5 -1261Q1249 -1152 1249 -1005Q1249 -858 1185.5 -751.5Q1122 -645 1001.5 -588.5Q881 -532 709 -532H315V-779H660Q754 -779 814 -804.5Q874 -830 904 -880.5Q934 -931 934 -1005Q934 -1081 904 -1132.5Q874 -1184 813.5 -1211Q753 -1238 659 -1238H440V0ZM964 0 601 -678H932L1302 0ZM1937 22Q1766 22 1642 -48Q1518 -118 1451.5 -247Q1385 -376 1385 -553Q1385 -726 1451 -856Q1517 -986 1638 -1059Q1759 -1132 1922 -1132Q2032 -1132 2127 -1097Q2222 -1062 2294 -991.5Q2366 -921 2406.5 -815Q2447 -709 2447 -565V-481H1508V-669H2300L2160 -619Q2160 -706 2133.5 -770.5Q2107 -835 2054.5 -870.5Q2002 -906 1925 -906Q1847 -906 1792.5 -870Q1738 -834 1710 -772.5Q1682 -711 1682 -632V-499Q1682 -402 1714.5 -336Q1747 -270 1805.5 -237Q1864 -204 1942 -204Q1995 -204 2038 -219Q2081 -234 2111.5 -263.5Q2142 -293 2158 -336L2430 -285Q2403 -193 2336 -123.5Q2269 -54 2168.5 -16Q2068 22 1937 22ZM2923 22Q2817 22 2732.5 -15.5Q2648 -53 2599.5 -127.5Q2551 -202 2551 -313Q2551 -406 2585.5 -469Q2620 -532 2679.5 -570Q2739 -608 2814.5 -628Q2890 -648 2973 -656Q3070 -666 3129.5 -674.5Q3189 -683 3216.5 -701.5Q3244 -720 3244 -756V-761Q3244 -809 3224 -842Q3204 -875 3164.5 -892.5Q3125 -910 3069 -910Q3011 -910 2968 -892.5Q2925 -875 2898 -846Q2871 -817 2858 -781L2583 -826Q2612 -924 2679 -992Q2746 -1060 2845.5 -1096Q2945 -1132 3070 -1132Q3160 -1132 3245 -1110.5Q3330 -1089 3397.5 -1044Q3465 -999 3504.5 -926.5Q3544 -854 3544 -753V0H3260V-155H3250Q3223 -103 3178 -63.5Q3133 -24 3069.5 -1Q3006 22 2923 22ZM3008 -189Q3079 -189 3132.5 -217Q3186 -245 3216 -293Q3246 -341 3246 -400V-521Q3233 -511 3206 -503Q3179 -495 3146 -489Q3113 -483 3081 -478Q3049 -473 3024 -470Q2969 -462 2927 -444Q2885 -426 2862 -396.5Q2839 -367 2839 -321Q2839 -278 2861 -248.5Q2883 -219 2921 -204Q2959 -189 3008 -189ZM4259 22Q4090 22 3967.5 -50.5Q3845 -123 3778.5 -252.5Q3712 -382 3712 -554Q3712 -728 3778.5 -857.5Q3845 -987 3967.5 -1059.5Q4090 -1132 4259 -1132Q4358 -1132 4442 -1106Q4526 -1080 4591 -1032Q4656 -984 4698 -915Q4740 -846 4756 -760L4477 -708Q4468 -752 4449 -786.5Q4430 -821 4403 -845.5Q4376 -870 4340.5 -883Q4305 -896 4262 -896Q4182 -896 4127.5 -853Q4073 -810 4045.5 -733Q4018 -656 4018 -555Q4018 -456 4045.5 -379Q4073 -302 4127.5 -258Q4182 -214 4262 -214Q4305 -214 4341 -227.5Q4377 -241 4405 -266.5Q4433 -292 4452 -328Q4471 -364 4479 -409L4758 -358Q4742 -269 4700 -199.5Q4658 -130 4593 -80Q4528 -30 4443.5 -4Q4359 22 4259 22ZM5478 -1118V-889H4815V-1118ZM4969 -1384H5269V-327Q5269 -274 5292.5 -248.5Q5316 -223 5371 -223Q5388 -223 5419 -227.5Q5450 -232 5466 -236L5509 -11Q5459 4 5409.5 10Q5360 16 5315 16Q5147 16 5058 -66Q4969 -148 4969 -301Z"/>
+
+<rect x="13" y="56" width="38" height="2" fill="#6feaff" class="blink"/>
+</g>
+</svg>

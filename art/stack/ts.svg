@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="174" viewBox="0 0 64 58"><title>TS</title><defs><clipPath id="frame"><rect width="64" height="58" rx="6"/></clipPath>
+<linearGradient id="bg" x2="0" y2="1">
+<stop offset="0%" stop-color="#201c42"/>
+<stop offset="100%" stop-color="#100e29"/>
+</linearGradient>
+<radialGradient id="glow">
+<stop offset="0%" stop-color="#579fff" stop-opacity="0.53"/>
+<stop offset="100%" stop-color="#579fff" stop-opacity="0.00"/>
+</radialGradient>
+</defs><style>
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.42}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes eq{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1.15)}75%{transform:scaleY(.73)}}
+@keyframes dash{to{stroke-dashoffset:-36}}
+@keyframes go{to{transform:translateX(-104px)}}
+@media (prefers-reduced-motion:no-preference){
+.blink{animation:blink 2s ease-in-out infinite}
+.spin{animation:spin 4s steps(18) infinite}
+.jump{animation:jump 2.5s ease-in-out infinite}
+.eq{animation:eq 1.4s ease-in-out infinite}
+.dash{animation:dash 2s linear infinite}
+.go{animation:go 3s linear infinite}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="64" height="58" fill="url(#bg)" />
+<circle cx="32" cy="19" r="32" fill="url(#glow)"/>
+<g class="jump" style="animation-delay:-1.000s;animation-duration:3.6s">
+<rect x="19" y="8" width="26" height="26" fill="#4281d5" />
+<path aria-label="TS" fill="#ffffff" transform="translate(22.41 30.00) scale(0.0078125 0.0078125)" d="M75 -1237V-1490H1292V-1237H837V0H531V-1237ZM1987 22Q1808 22 1675.5 -33Q1543 -88 1469 -196Q1395 -304 1391 -462H1688Q1694 -387 1733 -336.5Q1772 -286 1837 -261Q1902 -236 1984 -236Q2066 -236 2126.5 -259.5Q2187 -283 2221 -326Q2255 -369 2255 -426Q2255 -477 2224.5 -511.5Q2194 -546 2137 -571Q2080 -596 1998 -615L1834 -656Q1645 -702 1538 -800.5Q1431 -899 1431 -1061Q1431 -1196 1503.5 -1297Q1576 -1398 1702.5 -1454Q1829 -1510 1991 -1510Q2156 -1510 2279 -1453.5Q2402 -1397 2471 -1296.5Q2540 -1196 2542 -1065H2247Q2239 -1155 2170.5 -1204Q2102 -1253 1988 -1253Q1911 -1253 1856 -1231Q1801 -1209 1772.5 -1170Q1744 -1131 1744 -1081Q1744 -1026 1777 -989.5Q1810 -953 1865 -930.5Q1920 -908 1982 -893L2117 -860Q2211 -839 2292 -803Q2373 -767 2434 -714.5Q2495 -662 2528.5 -590Q2562 -518 2562 -424Q2562 -289 2494 -188.5Q2426 -88 2297 -33Q2168 22 1987 22Z"/>
+
+</g>
+<path aria-label="TS" fill="#f0ebff" transform="translate(26.38 48.00) scale(0.0042282 0.0048828)" d="M75 -1237V-1490H1292V-1237H837V0H531V-1237ZM2007 22Q1828 22 1695.5 -33Q1563 -88 1489 -196Q1415 -304 1411 -462H1708Q1714 -387 1753 -336.5Q1792 -286 1857 -261Q1922 -236 2004 -236Q2086 -236 2146.5 -259.5Q2207 -283 2241 -326Q2275 -369 2275 -426Q2275 -477 2244.5 -511.5Q2214 -546 2157 -571Q2100 -596 2018 -615L1854 -656Q1665 -702 1558 -800.5Q1451 -899 1451 -1061Q1451 -1196 1523.5 -1297Q1596 -1398 1722.5 -1454Q1849 -1510 2011 -1510Q2176 -1510 2299 -1453.5Q2422 -1397 2491 -1296.5Q2560 -1196 2562 -1065H2267Q2259 -1155 2190.5 -1204Q2122 -1253 2008 -1253Q1931 -1253 1876 -1231Q1821 -1209 1792.5 -1170Q1764 -1131 1764 -1081Q1764 -1026 1797 -989.5Q1830 -953 1885 -930.5Q1940 -908 2002 -893L2137 -860Q2231 -839 2312 -803Q2393 -767 2454 -714.5Q2515 -662 2548.5 -590Q2582 -518 2582 -424Q2582 -289 2514 -188.5Q2446 -88 2317 -33Q2188 22 2007 22Z"/>
+
+<rect x="13" y="56" width="38" height="2" fill="#579fff" class="blink"/>
+</g>
+</svg>
