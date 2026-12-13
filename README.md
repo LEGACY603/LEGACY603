@@ -94,7 +94,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LEGACY603?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="./assets/calendar.svg" width="100%" alt="499 contributions over 36 active days from 14 Dec 2025 to 13 Dec 2026"></a>
+  <a href="https://github.com/LEGACY603?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="./assets/calendar.svg" width="100%" alt="Contribution calendar showing daily activity, total contributions, active days and the busiest day"></a>
 </p>
 
 <p align="center"><strong>BUILD YOUR LEGACY.</strong></p>
