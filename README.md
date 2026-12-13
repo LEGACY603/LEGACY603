@@ -17,72 +17,70 @@
   <a href="https://github.com/LEGACY603/LEGACY603/blob/main/notes/README.md"><img width="154" src="./assets/notes.svg" alt="Lecture notes"></a>
 </p>
 
-<br clear="both">
-
 <h2 align="center">🛠️ Languages &amp; Tools</h2>
 
 <table>
   <tr>
-    <td width="51%"><strong>Core languages</strong><br><sub>C++ · Python · Java · Bash</sub></td>
+    <td width="510"><strong>Core languages</strong><br>C++ · Python · Java · Bash</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/cpp"><img width="43" height="43" alt="C++" title="C++" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CPP.svg"></a>
-      <a href="https://github.com/topics/python"><img width="43" height="43" alt="Python" title="Python" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg"></a>
-      <a href="https://github.com/topics/java"><img width="43" height="43" alt="Java" title="Java" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg"></a>
-      <a href="https://github.com/topics/bash"><img width="43" height="43" alt="Bash" title="Bash" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Bash-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/python"><img width="43" height="43" alt="Python" title="Python" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/java"><img width="43" height="43" alt="Java" title="Java" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/bash"><img width="43" height="43" alt="Bash" title="Bash" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Bash-Dark.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>Web fundamentals</strong><br><sub>HTML · CSS · JavaScript · TypeScript</sub></td>
+    <td width="510"><strong>Web fundamentals</strong><br>HTML · CSS · JavaScript · TypeScript</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/html"><img width="43" height="43" alt="HTML" title="HTML" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/HTML.svg"></a>
-      <a href="https://github.com/topics/css"><img width="43" height="43" alt="CSS" title="CSS" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg"></a>
-      <a href="https://github.com/topics/javascript"><img width="43" height="43" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg"></a>
-      <a href="https://github.com/topics/typescript"><img width="43" height="43" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/css"><img width="43" height="43" alt="CSS" title="CSS" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/javascript"><img width="43" height="43" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/typescript"><img width="43" height="43" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>Frontend</strong><br><sub>React · Next.js · Vite · npm</sub></td>
+    <td width="510"><strong>Frontend</strong><br>React · Next.js · Vite · npm</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/react"><img width="43" height="43" alt="React" title="React" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg"></a>
-      <a href="https://github.com/topics/nextjs"><img width="43" height="43" alt="Next.js" title="Next.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NextJS-Dark.svg"></a>
-      <a href="https://github.com/topics/vite"><img width="43" height="43" alt="Vite" title="Vite" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg"></a>
-      <a href="https://github.com/topics/npm"><img width="43" height="43" alt="npm" title="npm" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Npm-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/nextjs"><img width="43" height="43" alt="Next.js" title="Next.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NextJS-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/vite"><img width="43" height="43" alt="Vite" title="Vite" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/npm"><img width="43" height="43" alt="npm" title="npm" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Npm-Dark.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>Backend &amp; bots</strong><br><sub>FastAPI · Node.js · aiogram · pytest</sub></td>
+    <td width="510"><strong>Backend &amp; bots</strong><br>FastAPI · Node.js · aiogram · pytest</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/fastapi"><img width="43" height="43" alt="FastAPI" title="FastAPI" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/FastAPI.svg"></a>
-      <a href="https://github.com/topics/nodejs"><img width="43" height="43" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NodeJS-Dark.svg"></a>
-      <a href="https://github.com/topics/aiogram"><img width="43" height="43" alt="aiogram" title="aiogram" src="./assets/bot.svg"></a>
-      <a href="https://github.com/topics/pytest"><img width="43" height="43" alt="pytest" title="pytest" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pytest/pytest-original.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/nodejs"><img width="43" height="43" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NodeJS-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/aiogram"><img width="43" height="43" alt="aiogram" title="aiogram" src="./assets/bot.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/pytest"><img width="43" height="43" alt="pytest" title="pytest" src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pytest/pytest-original.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>Databases</strong><br><sub>SQL · PostgreSQL · SQLAlchemy · asyncpg</sub></td>
+    <td width="510"><strong>Databases</strong><br>SQL · PostgreSQL · SQLAlchemy · asyncpg</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/sql"><img width="43" height="43" alt="SQL" title="SQL" src="./assets/sql.svg"></a>
-      <a href="https://github.com/topics/postgresql"><img width="43" height="43" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg"></a>
-      <a href="https://github.com/topics/sqlalchemy"><img width="43" height="43" alt="SQLAlchemy" title="SQLAlchemy" src="./assets/alchemy.svg"></a>
-      <a href="https://github.com/topics/asyncpg"><img width="43" height="43" alt="asyncpg" title="asyncpg" src="./assets/async.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/postgresql"><img width="43" height="43" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/sqlalchemy"><img width="43" height="43" alt="SQLAlchemy" title="SQLAlchemy" src="./assets/alchemy.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/asyncpg"><img width="43" height="43" alt="asyncpg" title="asyncpg" src="./assets/async.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>DevOps</strong><br><sub>Linux · Docker · Git · GitHub Actions</sub></td>
+    <td width="510"><strong>DevOps</strong><br>Linux · Docker · Git · GitHub Actions</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/linux"><img width="43" height="43" alt="Linux" title="Linux" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Linux-Dark.svg"></a>
-      <a href="https://github.com/topics/docker"><img width="43" height="43" alt="Docker" title="Docker" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg"></a>
-      <a href="https://github.com/topics/git"><img width="43" height="43" alt="Git" title="Git" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg"></a>
-      <a href="https://github.com/topics/github-actions"><img width="43" height="43" alt="GitHub Actions" title="GitHub Actions" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/docker"><img width="43" height="43" alt="Docker" title="Docker" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/git"><img width="43" height="43" alt="Git" title="Git" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/github-actions"><img width="43" height="43" alt="GitHub Actions" title="GitHub Actions" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg"></a>
     </td>
   </tr>
   <tr>
-    <td width="51%"><strong>Editors &amp; writing</strong><br><sub>VS Code · IntelliJ IDEA · Markdown · LaTeX</sub></td>
+    <td width="510"><strong>Editors &amp; writing</strong><br>VS Code · IntelliJ IDEA · Markdown · LaTeX</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/vscode"><img width="43" height="43" alt="VS Code" title="VS Code" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/VSCode-Dark.svg"></a>
-      <a href="https://github.com/topics/intellij-idea"><img width="43" height="43" alt="IntelliJ IDEA" title="IntelliJ IDEA" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Idea-Dark.svg"></a>
-      <a href="https://github.com/topics/markdown"><img width="43" height="43" alt="Markdown" title="Markdown" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Markdown-Dark.svg"></a>
-      <a href="https://github.com/topics/latex"><img width="43" height="43" alt="LaTeX" title="LaTeX" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/LaTeX-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/intellij-idea"><img width="43" height="43" alt="IntelliJ IDEA" title="IntelliJ IDEA" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Idea-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/markdown"><img width="43" height="43" alt="Markdown" title="Markdown" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Markdown-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/latex"><img width="43" height="43" alt="LaTeX" title="LaTeX" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/LaTeX-Dark.svg"></a>
     </td>
   </tr>
 </table>
