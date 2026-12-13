@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="174" viewBox="0 0 64 58"><title>Python</title><defs><clipPath id="frame"><rect width="64" height="58" rx="6"/></clipPath>
+<linearGradient id="bg" x2="0" y2="1">
+<stop offset="0%" stop-color="#201c42"/>
+<stop offset="100%" stop-color="#100e29"/>
+</linearGradient>
+<radialGradient id="glow">
+<stop offset="0%" stop-color="#7eaeff" stop-opacity="0.53"/>
+<stop offset="100%" stop-color="#7eaeff" stop-opacity="0.00"/>
+</radialGradient>
+</defs><style>
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.42}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes eq{0%,100%{transform:scaleY(.5)}40%{transform:scaleY(1.15)}75%{transform:scaleY(.73)}}
+@keyframes dash{to{stroke-dashoffset:-36}}
+@keyframes go{to{transform:translateX(-104px)}}
+@media (prefers-reduced-motion:no-preference){
+.blink{animation:blink 2s ease-in-out infinite}
+.spin{animation:spin 4s steps(18) infinite}
+.jump{animation:jump 2.5s ease-in-out infinite}
+.eq{animation:eq 1.4s ease-in-out infinite}
+.dash{animation:dash 2s linear infinite}
+.go{animation:go 3s linear infinite}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="64" height="58" fill="url(#bg)" />
+<circle cx="32" cy="19" r="32" fill="url(#glow)"/>
+<g class="jump" style="animation-delay:-0.000s;animation-duration:3.6s">
+<g transform="">
+<path fill="#7cbfff" d="M25 14V9H27V7H37V9H39V18H37V20H27V22H24V28H20V26H18V17H20V15H32V14Z" />
+<rect x="28" y="9" width="2" height="2" fill="#1b224d" />
+</g>
+<g transform="rotate(180 32 21)">
+<path fill="#ffda7e" d="M25 14V9H27V7H37V9H39V18H37V20H27V22H24V28H20V26H18V17H20V15H32V14Z" />
+<rect x="28" y="9" width="2" height="2" fill="#1b224d" />
+</g>
+</g>
+<path aria-label="Python" fill="#f0ebff" transform="translate(15.45 48.00) scale(0.0047834 0.0048828)" d="M135 0V-1490H716Q886 -1490 1005 -1425.5Q1124 -1361 1186.5 -1247.5Q1249 -1134 1249 -987Q1249 -839 1185.5 -726.5Q1122 -614 1001.5 -550.5Q881 -487 709 -487H335V-733H660Q754 -733 814.5 -765.5Q875 -798 904.5 -855Q934 -912 934 -987Q934 -1062 904.5 -1118.5Q875 -1175 814 -1206.5Q753 -1238 659 -1238H440V0ZM1406 396 1475 170 1512 179Q1572 195 1619 188Q1666 181 1694.5 150Q1723 119 1729 63L1737 3L1317 -1118H1636L1824 -538Q1858 -428 1879.5 -318Q1901 -208 1929 -88H1859Q1886 -208 1913 -318.5Q1940 -429 1976 -538L2172 -1118H2487L2012 132Q1978 222 1925 288Q1872 354 1793 390Q1714 426 1602 426Q1542 426 1490 417.5Q1438 409 1406 396ZM3161 -1118V-889H2498V-1118ZM2652 -1384H2952V-327Q2952 -274 2975.5 -248.5Q2999 -223 3054 -223Q3071 -223 3102 -227.5Q3133 -232 3149 -236L3192 -11Q3142 4 3092.5 10Q3043 16 2998 16Q2830 16 2741 -66Q2652 -148 2652 -301ZM3615 -647V0H3315V-1490H3609V-839H3585Q3629 -979 3718.5 -1055.5Q3808 -1132 3950 -1132Q4066 -1132 4152.5 -1081.5Q4239 -1031 4287 -936.5Q4335 -842 4335 -711V0H4034V-659Q4034 -763 3980.5 -822Q3927 -881 3832 -881Q3769 -881 3719.5 -853.5Q3670 -826 3642.5 -774Q3615 -722 3615 -647ZM5049 22Q4881 22 4758 -50.5Q4635 -123 4568.5 -252.5Q4502 -382 4502 -554Q4502 -728 4568.5 -857.5Q4635 -987 4758 -1059.5Q4881 -1132 5049 -1132Q5218 -1132 5340.5 -1059.5Q5463 -987 5529.5 -857.5Q5596 -728 5596 -554Q5596 -382 5529.5 -252.5Q5463 -123 5340.5 -50.5Q5218 22 5049 22ZM5049 -214Q5129 -214 5183 -258.5Q5237 -303 5264 -380.5Q5291 -458 5291 -555Q5291 -654 5264 -731Q5237 -808 5183 -852Q5129 -896 5049 -896Q4969 -896 4915.5 -852Q4862 -808 4835 -731Q4808 -654 4808 -555Q4808 -458 4835 -380.5Q4862 -303 4915.5 -258.5Q4969 -214 5049 -214ZM6064 -647V0H5764V-1118H6047L6052 -839H6034Q6078 -979 6167.5 -1055.5Q6257 -1132 6399 -1132Q6515 -1132 6601.5 -1081.5Q6688 -1031 6735.5 -936.5Q6783 -842 6783 -711V0H6483V-659Q6483 -763 6429.5 -822Q6376 -881 6281 -881Q6218 -881 6168.5 -853.5Q6119 -826 6091.5 -774Q6064 -722 6064 -647Z"/>
+
+<rect x="13" y="56" width="38" height="2" fill="#7eaeff" class="blink"/>
+</g>
+</svg>
