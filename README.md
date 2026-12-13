@@ -85,12 +85,16 @@
   </tr>
 </table>
 
-<h2 align="center">🏆 GitHub Achievements</h2>
+<h2 align="center">🏆 GitHub Achievements &amp; Highlights</h2>
 
 <p align="center">
-  <a href="https://github.com/LEGACY603?achievement=quickdraw&amp;tab=achievements"><img width="92" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" title="Quickdraw"></a>　
-  <a href="https://github.com/LEGACY603?achievement=pull-shark&amp;tab=achievements"><img width="112" src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" alt="Pull Shark ×2" title="Pull Shark ×2"></a>　
-  <a href="https://github.com/LEGACY603?achievement=yolo&amp;tab=achievements"><img width="92" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" title="YOLO"></a>
+  <a href="https://github.com/LEGACY603?achievement=quickdraw&amp;tab=achievements"><img width="11%" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" title="Quickdraw"></a>　
+  <a href="https://github.com/LEGACY603?achievement=pull-shark&amp;tab=achievements"><img width="13%" src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" alt="Pull Shark ×2" title="Pull Shark ×2"></a>　
+  <a href="https://github.com/LEGACY603?achievement=yolo&amp;tab=achievements"><img width="11%" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" title="YOLO"></a>
+</p>
+
+<p align="center">
+  <a href="https://docs.github.com/en/integrations/concepts/github-developer-program"><img width="342" src="./assets/developer.svg" alt="GitHub Developer Program Member"></a>
 </p>
 
 <p align="center">
