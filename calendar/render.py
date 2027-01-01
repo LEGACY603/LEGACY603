@@ -6,6 +6,8 @@ import subprocess
 from datetime import date, timedelta
 from pathlib import Path
 
+from public_data import fetch_public
+
 QUERY = """
 query ProfileCalendar($login: String!) {
   user(login: $login) {
@@ -145,10 +147,13 @@ def render(days):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--login", default="LEGACY603")
-    parser.add_argument("--input", type=Path, help="Read a saved GraphQL response")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--input", type=Path, help="Read a saved GraphQL response")
+    source.add_argument("--public", action="store_true", help="Use only anonymously visible profile counts")
     parser.add_argument("--output", type=Path, default=Path("calendar.svg"))
     args = parser.parse_args()
-    response = json.loads(args.input.read_bytes()) if args.input else fetch(args.login)
+    response = (json.loads(args.input.read_bytes()) if args.input
+                else fetch_public(args.login) if args.public else fetch(args.login))
     svg = render(daily_counts(response))
     args.output.write_text(svg, encoding="utf-8")
 

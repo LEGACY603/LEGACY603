@@ -4,7 +4,15 @@ Generate an animated SVG of the last 365 days of GitHub contributions. The chart
 
 ![Sample contribution calendar](../assets/calendar.svg)
 
-## Run locally
+## Refresh the public snapshot
+
+Use the anonymous contribution calendar directly from GitHub; no token, private repository metadata, or authenticated session is needed. The parser checks the displayed total against the daily counts and rejects missing data.
+
+```sh
+python3 calendar/render.py --public --login LEGACY603 --output assets/calendar.svg
+```
+
+## Run locally with GraphQL
 
 Use Python 3.10+ and the [GitHub CLI](https://cli.github.com/) signed in to GitHub.com. From the repository root, run
 
@@ -20,4 +28,4 @@ For an offline render, use `--input response.json` with a saved response to the 
 python3 -m unittest discover -s calendar
 ```
 
-The profile displays a dated snapshot. Replace `assets/calendar.svg` with the reviewed output to refresh it. The generator runs on demand and never pushes changes.
+The profile displays a dated snapshot. Review the rendered SVG before committing it. The generator runs on demand and never pushes changes.

@@ -6,11 +6,11 @@
 
 📍 **Saint Petersburg**　·　**603**
 
-⚡ I build web apps and Telegram bots.
+⚡ I build full-stack web apps, backend services and Telegram bots.
 
 🎙️ I turn recorded lectures into Markdown and PDF.
 
-🧩 I’m into graph algorithms and string matching.
+🧩 I work on algorithms, systems programming and performance optimization.
 
 <p>
   <a href="https://t.me/LEGACY603"><img width="154" src="./assets/telegram.svg" alt="Telegram @LEGACY603"></a>
@@ -57,6 +57,14 @@
     </td>
   </tr>
   <tr>
+    <td width="510"><strong>Java backend</strong><br>Spring Boot · Maven · Kafka</td>
+    <td width="490" align="center">
+      <a href="https://github.com/topics/spring-boot"><img width="43" height="43" alt="Spring Boot" title="Spring Boot" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Spring-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/maven"><img width="43" height="43" alt="Maven" title="Maven" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Maven-Dark.svg"></a>
+    &ensp;&ensp;      <a href="https://github.com/topics/kafka"><img width="43" height="43" alt="Kafka" title="Kafka" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Kafka.svg"></a>
+    </td>
+  </tr>
+  <tr>
     <td width="510"><strong>Databases</strong><br>SQL · PostgreSQL · SQLAlchemy · asyncpg</td>
     <td width="490" align="center">
       <a href="https://github.com/topics/sql"><img width="43" height="43" alt="SQL" title="SQL" src="./assets/sql.svg"></a>
@@ -97,8 +105,12 @@
   <a href="https://docs.github.com/en/integrations/concepts/github-developer-program"><img width="342" src="./assets/developer.svg" alt="GitHub Developer Program Member"></a>
 </p>
 
+<h2 align="center">📊 Contribution Activity</h2>
+
 <p align="center">
-  <a href="https://github.com/LEGACY603?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="./assets/calendar.svg" width="100%" alt="Contribution calendar showing daily activity, total contributions, active days and the busiest day"></a>
+  <a href="https://github.com/LEGACY603?tab=overview"><img src="./assets/calendar.svg" width="100%" alt="Contribution calendar showing daily activity, total contributions, active days and the busiest day"></a>
 </p>
+
+<p align="center"><sub>Rolling 365-day snapshot · visible GitHub profile activity · dates and counts from GitHub.</sub></p>
 
 <p align="center"><strong>BUILD YOUR LEGACY.</strong></p>
