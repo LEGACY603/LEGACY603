@@ -28,4 +28,8 @@ For an offline render, use `--input response.json` with a saved response to the 
 python3 -m unittest discover -s calendar
 ```
 
-The profile displays a dated snapshot. Review the rendered SVG before committing it. The generator runs on demand and never pushes changes.
+The profile displays a dated snapshot. Review the rendered SVG before committing it. The generator itself never pushes changes.
+
+## Scheduled refresh
+
+The repository workflow [Refresh profile calendar](../.github/workflows/profile-calendar.yml) runs weekly on Mondays at 04:17 UTC and can also be started manually in the Actions tab. It uses public profile data, runs the test suite, and commits only a changed SVG under the GitHub Actions bot identity. No personal access token or extra secrets are needed. If GitHub changes the calendar markup, validation fails and the last verified snapshot stays published. Disable the workflow in Actions to stop the schedule.
